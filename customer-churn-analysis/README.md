@@ -4,6 +4,7 @@ Telecom customer churn analysis in Python (Pandas, Matplotlib, scikit-learn). Th
 
 - `churn_analysis.ipynb`: data cleaning and exploratory analysis
 - `churn_prediction.ipynb`: Logistic Regression and Random Forest churn models
+- `cross_sell_analysis.ipynb`: which add-on services go together, and which customers to offer them to
 
 ## Key Findings (exploratory analysis)
 
@@ -37,6 +38,14 @@ Cross-validated AUC on the training data: 0.848 (Random Forest), 0.846 (Logistic
 ![Feature importance](images/feature_importance.png)
 ![Churn by service](images/churn_by_service.png)
 ![Risk bands](images/risk_bands.png)
+
+## Cross-Sell Opportunities
+
+1. **Online Security and Tech Support go together most:** customers have both 1.47 times as often as expected by chance.
+2. **1,458 current customers have only one of the two:** 724 have security but not support, and 734 have support but not security. They are the first group to contact.
+3. **Churn is 9.0% for customers with both services**, 21.8% with one and 49.0% with neither (internet customers only).
+
+![Churn by security and support](images/cross_sell_churn.png)
 
 ## Recommendations
 
